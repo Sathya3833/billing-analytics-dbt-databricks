@@ -1,0 +1,5 @@
+product_id,product_name,product_category,unit_price
+101,Basic Plan,Subscription,29.00
+102,Pro Plan,Subscription,79.00
+103,Enterprise Add-on,AddOn,199.00
+104,Support Package,Service,49.00

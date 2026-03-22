@@ -1,0 +1,6 @@
+customer_id,customer_name,email,country,customer_status,signup_date
+1,Alice Johnson,alice@example.com,Canada,active,2024-01-05
+2,Bob Smith,bob@example.com,USA,active,2024-01-12
+3,Carol Lee,carol@example.com,Canada,inactive,2024-02-10
+4,David Kumar,david@example.com,UK,active,2024-02-15
+5,Eva Brown,eva@example.com,USA,active,2024-03-01
